@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+- 📖 I'm currently a student
+- 🌱 Learning git alongside GitHub!
 <!--
 **A-Unknown-P/A-Unknown-P** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
